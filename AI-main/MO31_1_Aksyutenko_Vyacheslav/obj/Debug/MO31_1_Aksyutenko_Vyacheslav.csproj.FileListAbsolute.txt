@@ -1,0 +1,21 @@
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\bin\Debug\MO31_2_Myasoedov_Andrew.exe.config
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\bin\Debug\MO31_2_Myasoedov_Andrew.exe
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\bin\Debug\MO31_2_Myasoedov_Andrew.pdb
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.Form1.resources
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.Properties.Resources.resources
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.csproj.GenerateResource.cache
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.exe
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.pdb
+C:\Users\User\source\repos\MO31_2_Myasoedov_Andrew\MO31_2_Myasoedov_Andrew\obj\Debug\MO31_2_Myasoedov_Andrew.exe.config
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\bin\Debug\MO31_1_Aksyutenko_Vyacheslav.exe.config
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\bin\Debug\MO31_1_Aksyutenko_Vyacheslav.exe
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\bin\Debug\MO31_1_Aksyutenko_Vyacheslav.pdb
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\obj\Debug\MO31_1_Aksyutenko_Vyacheslav.csproj.AssemblyReference.cache
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\obj\Debug\MO31_1_Aksyutenko_Vyacheslav.Form1.resources
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\obj\Debug\MO31_1_Aksyutenko_Vyacheslav.Properties.Resources.resources
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\obj\Debug\MO31_1_Aksyutenko_Vyacheslav.csproj.GenerateResource.cache
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\obj\Debug\MO31_1_Aksyutenko_Vyacheslav.csproj.CoreCompileInputs.cache
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\obj\Debug\MO31_1_Aksyutenko_Vyacheslav.exe
+C:\Users\orbis\OneDrive\Рабочий стол\AI\AI-main\MO31_1_Aksyutenko_Vyacheslav\obj\Debug\MO31_1_Aksyutenko_Vyacheslav.pdb
